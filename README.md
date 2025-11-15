@@ -39,9 +39,7 @@ The project utilizes Python programming language along with libraries such as pa
 - Real-time analytics and predictive modeling capabilities.
 
 ## Contributors:
-- Akaash Gupta Vandanapu
 - Anirudh Dattu
+- Akaash Gupta Vandanapu
 
 
-## License:
-This project is licensed under the [License Name] license. See the LICENSE file for details.
